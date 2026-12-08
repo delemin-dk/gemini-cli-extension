@@ -1,0 +1,11 @@
+{
+  "name": "delemin",
+  "version": "1.0.0",
+  "description": "deleminMCP – official data on Danish companies: CVR, annual reports, owners, capital, notices and properties. Sign in with your delemin account on first use; no key.",
+  "mcpServers": {
+    "delemin": {
+      "httpUrl": "https://delemin.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
